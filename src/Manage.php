@@ -11,6 +11,7 @@
  * @copyright Franck Paul contact@open-time.net
  * @copyright GPL-2.0 https://www.gnu.org/licenses/gpl-2.0.html
  */
+
 declare(strict_types=1);
 
 namespace Dotclear\Plugin\discreteCat;
@@ -101,7 +102,7 @@ class Manage
 
         App::backend()->page()->openModule(
             My::name(),
-            My::cssLoad('admin.css')
+            My::cssLoad('admin.css') . App::backend()->page()->jsConfirmClose('discrete-cat')
         );
 
         echo App::backend()->page()->breadcrumb(
@@ -181,10 +182,10 @@ class Manage
                     ->items([
                         (new Submit(['frmsubmit']))
                             ->value(__('Save')),
-                        ... My::hiddenFields(),
+                        ...My::hiddenFields(),
                     ]),
             ])
-        ->render();
+            ->render();
 
         App::backend()->page()->closeModule();
     }
