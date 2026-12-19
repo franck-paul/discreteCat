@@ -18,9 +18,9 @@ if (isset($this) && is_object($this) && method_exists($this, 'registerModule') &
         'Discrete categories',
         'Exclude some categories from Home and RSS/Atom feed',
         'Franck Paul',
-        '8.0',
+        '8.1',
         [
-            'date'        => '2026-11-08T10:14:29+0100',
+            'date'        => '2026-12-19T10:44:27+0100',
             'requires'    => [['core', '2.40']],
             'permissions' => '',
             'type'        => 'plugin',
